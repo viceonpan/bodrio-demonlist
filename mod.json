@@ -1,0 +1,22 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "viceonpan.bodrio-demonlist",
+	"name": "Bodrio Demon List",
+	"version": "v1.0.0",
+	"developer": "viceonpan",
+	"description": "Muestra la Bodrio Demon List (top 1, top 2, ...) dentro del juego.",
+	"settings": {
+		"data-url": {
+			"type": "string",
+			"name": "URL de datos",
+			"description": "Carpeta que contiene _list.json y los JSON de cada nivel.",
+			"default": "https://viceonpan.github.io/damian-demonlist/data"
+		}
+	}
+}
