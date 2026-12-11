@@ -1,0 +1,31 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "tuusuario.mod-launcher",
+	"name": "Mod Launcher",
+	"version": "v1.0.0",
+	"developer": "TuUsuario",
+	"description": "Instala y actualiza mods desde un repositorio de GitHub.",
+	"resources": {
+		"spritesheets": {}
+	},
+	"settings": {
+		"index-url": {
+			"type": "string",
+			"name": "URL del índice",
+			"description": "URL del <cy>index.json</c> del repositorio hub (raw.githubusercontent.com).",
+			"default": "https://raw.githubusercontent.com/TuUsuario/mod-hub/main/index.json"
+		},
+		"check-on-launch": {
+			"type": "bool",
+			"name": "Buscar actualizaciones al iniciar",
+			"description": "Muestra un aviso en el menú principal si hay actualizaciones disponibles.",
+			"default": true
+		}
+	}
+}
